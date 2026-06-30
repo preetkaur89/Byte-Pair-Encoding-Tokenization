@@ -1,0 +1,3 @@
+# This implementation relies only on the Python standard library
+# (argparse, collections, heapq, time, gc, sys, re, typing).
+# No external dependencies are required — Python 3.8+ is sufficient.
